@@ -1,0 +1,3 @@
+Startup guard: Маршруты без политики доступа: /forgotten ['GET', 'HEAD', 'OPTIONS']
+Object policy disabled: own = 200 foreign = 404
+Policy restored; both checks passed.
